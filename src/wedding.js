@@ -1,0 +1,45 @@
+export const wedding = {
+  groom: {
+    name: '홍길동',
+    firstName: '길동',
+    father: '홍판서',
+    mother: '성춘향',
+    relation: '장남',
+    phone: '010-1234-5678',
+  },
+  bride: {
+    name: '홍길순',
+    firstName: '길순',
+    father: '홍만수',
+    mother: '김순이',
+    relation: '장녀',
+    phone: '010-9876-5432',
+  },
+  accounts: {
+    groom: [
+      { relation: '신랑', name: '홍길동', bank: '우리', number: '123-456-789012' },
+      { relation: '신랑 아버지', name: '홍판서', bank: '토스', number: '234-567-890123' },
+      { relation: '신랑 어머니', name: '성춘향', bank: '새마을', number: '345-678-901234' },
+    ],
+    bride: [
+      { relation: '신부', name: '홍길순', bank: '토스', number: '456-789-012345' },
+      { relation: '신부 아버지', name: '홍만수', bank: '농협', number: '567-890-123456' },
+      { relation: '신부 어머니', name: '김순이', bank: '농협', number: '678-901-234567' },
+    ],
+  },
+  date: '2026-10-10T12:30:00+09:00',
+  dateLabel: '2026년 10월 10일 토요일 오후 12시 30분',
+  venue: '예시 웨딩홀 3층 그랜드홀',
+  address: '서울특별시 중구 세종대로 110',
+  kakaoMapAppUrl: 'kakaomap://search?q=예시%20웨딩홀%20서울특별시%20중구%20세종대로%20110',
+  naverMapAppUrl: 'nmap://search?query=예시%20웨딩홀%20서울특별시%20중구%20세종대로%20110',
+  kakaoMapUrl: 'https://map.kakao.com/link/search/서울특별시%20중구%20세종대로%20110',
+  naverMapUrl: 'https://map.naver.com/p/search/서울특별시%20중구%20세종대로%20110',
+  message: [
+    '깊어가는 가을',
+    '서로의 내일이 되기로 한 두 사람이',
+    '새로운 출발을 시작합니다.',
+    '소중한 걸음으로 함께하시어',
+    '따뜻한 축복을 전해 주시면 감사하겠습니다.',
+  ],
+};
